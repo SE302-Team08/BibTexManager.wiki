@@ -16,6 +16,6 @@
 
 .The user should be able to do searches inside the current BibTex library by typing keywords of any type. The user should also be able choose to filter the results of the search.
 
-.The user should be able to do online searching of different BibTex entries, provided that the user has an internet connection.
 
-.The user should be able to convert the BibTex file into HTML format to upload the libraries to websites.
+
+![](https://prnt.sc/qefz4j)
