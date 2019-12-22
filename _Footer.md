@@ -17,4 +17,3 @@
 .The user should be able to do searches inside the current BibTex library by typing keywords of any type. The user should also be able choose to filter the results of the search.
 
 
-![ sdsadad](https://prnt.sc/qefz4j)
