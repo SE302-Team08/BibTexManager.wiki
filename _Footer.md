@@ -10,7 +10,7 @@
 
 .The user shall be able to delete the existing entries inside the BibTex library.
 
-.The user shall be able to sort the current BibTex library by the fields of the entries inside the library. This sorting can be done in three ways. The first is alphabetical ordering, the second is numerical ordering, and the last is ordering by date.
+.The user shall be able to sort the current BibTex library by the fields of the entries inside the library. 
 
 .The user should be able to undo or redo their actions by selecting "Undo" or "Redo" options from the "Edit" menu item.
 
@@ -18,4 +18,4 @@
 
 
 
-![](https://prnt.sc/qefz4j)
+https://prnt.sc/qefz4j
